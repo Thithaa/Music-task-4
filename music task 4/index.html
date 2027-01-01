@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamil Vibes | Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header>
+            <h1>🎵 Tamil Vibes</h1>
+            <p>Your favourite Tamil music, all in one place.</p>
+        </header>
+
+        <!-- Main Player -->
+        <main class="player">
+
+            <div class="album-art">
+                <div class="music-icon">♫</div>
+            </div>
+
+            <div class="song-info">
+                <h2 id="songTitle">Aalaporan Tamizhan</h2>
+                <p id="artist">A.R. Rahman</p>
+            </div>
+
+            <!-- Audio Element -->
+            <audio id="audio"></audio>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <span id="currentTime">0:00</span>
+
+                <input type="range"
+                       id="progress"
+                       value="0"
+                       min="0"
+                       max="100">
+
+                <span id="duration">0:00</span>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+
+                <button id="prevBtn" title="Previous">⏮</button>
+
+                <button id="playBtn" class="play-btn" title="Play">
+                    ▶
+                </button>
+
+                <button id="nextBtn" title="Next">⏭</button>
+
+            </div>
+
+            <!-- Volume -->
+            <div class="volume-container">
+                <span>🔊</span>
+
+                <input type="range"
+                       id="volume"
+                       min="0"
+                       max="1"
+                       step="0.01"
+                       value="0.7">
+            </div>
+
+        </main>
+
+        <!-- Playlist -->
+        <section class="playlist-section">
+
+            <h2>My Playlist</h2>
+
+            <div id="playlist" class="playlist">
+
+                <!-- Songs are added using JavaScript -->
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Made with ❤️ for Tamil Music Lovers</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
